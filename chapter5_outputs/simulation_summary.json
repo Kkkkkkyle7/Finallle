@@ -1,0 +1,88 @@
+{
+  "exp1_tau_05": [
+    {
+      "tau": 0.5,
+      "b": 2,
+      "N": 1000,
+      "RMSE_online": 0.1007769258477764,
+      "RMSE_full": 0.10077692584880148,
+      "RelEff": 0.9999999999898282
+    },
+    {
+      "tau": 0.5,
+      "b": 5,
+      "N": 1000,
+      "RMSE_online": 0.1029814360060197,
+      "RMSE_full": 0.1029814360178553,
+      "RelEff": 0.9999999998850705
+    },
+    {
+      "tau": 0.5,
+      "b": 10,
+      "N": 1000,
+      "RMSE_online": 0.10021035791671404,
+      "RMSE_full": 0.10021035793494752,
+      "RelEff": 0.9999999998180479
+    },
+    {
+      "tau": 0.5,
+      "b": 20,
+      "N": 1000,
+      "RMSE_online": 0.10241619169920137,
+      "RMSE_full": 0.10241619177103334,
+      "RelEff": 0.9999999992986268
+    },
+    {
+      "tau": 0.5,
+      "b": 50,
+      "N": 1000,
+      "RMSE_online": 0.10058421076424873,
+      "RMSE_full": 0.10058421094980828,
+      "RelEff": 0.999999998155182
+    }
+  ],
+  "exp3": [
+    {
+      "p": 20,
+      "s": 5,
+      "N": 1000,
+      "ExactRate_PenOnline": 0.97,
+      "RMSE_act_PenOnline": 0.11039597162753145,
+      "RMSE_inact_PenOnline": 0.0004733494004217234,
+      "ExactRate_FullSCAD": 0.95,
+      "RMSE_act_FullSCAD": 0.09855031311460605,
+      "RMSE_inact_FullSCAD": 0.005450192000807883,
+      "ExactRate_FullLASSO": 0.2,
+      "RMSE_act_FullLASSO": 0.18770084083532956,
+      "RMSE_inact_FullLASSO": 0.025819887763686468
+    },
+    {
+      "p": 40,
+      "s": 8,
+      "N": 1000,
+      "ExactRate_PenOnline": 0.97,
+      "RMSE_act_PenOnline": 0.1394980629254372,
+      "RMSE_inact_PenOnline": 0.00040991504393167856,
+      "ExactRate_FullSCAD": 0.99,
+      "RMSE_act_FullSCAD": 0.13068823752514616,
+      "RMSE_inact_FullSCAD": 8.896135524202108e-05,
+      "ExactRate_FullLASSO": 0.03,
+      "RMSE_act_FullLASSO": 0.2634049236700838,
+      "RMSE_inact_FullLASSO": 0.035570294590706375
+    },
+    {
+      "p": 60,
+      "s": 10,
+      "N": 1000,
+      "ExactRate_PenOnline": 0.94,
+      "RMSE_act_PenOnline": 0.14342995807296133,
+      "RMSE_inact_PenOnline": 0.001215375261475431,
+      "ExactRate_FullSCAD": 0.98,
+      "RMSE_act_FullSCAD": 0.14053119899314093,
+      "RMSE_inact_FullSCAD": 0.0018726919870406178,
+      "ExactRate_FullLASSO": 0.0,
+      "RMSE_act_FullLASSO": 0.2930097185377324,
+      "RMSE_inact_FullLASSO": 0.04120709073901438
+    }
+  ]
+}
